@@ -3,16 +3,16 @@ The tool is building with django+python. So here is also a summary for how to bu
 # Dev Env Setup
 
 * To ensure the python3 and django is installed correctly
-> python3 -m django --version
+``` python3 -m django --version```
 
 * To create the project
-> django-admin startproject DrawCounter
+``` django-admin startproject DrawCounter```
 
 * To create the app inside
-> python manage.py startapp counter
+``` python manage.py startapp counter```
 
 * To startup the web server
-> python manage.py runserver
+``` python manage.py runserver```
 
 # To design and prepare for DB models
 Given the DB requirement is simple, we just using default SQLite is good enough.
