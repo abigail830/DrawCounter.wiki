@@ -27,8 +27,10 @@ Basically we just need 2 sets of info, one is the member personal info(such as n
 Detail could refer to [models.py](https://github.com/abigail830/DrawCounter/blob/master/counter/models.py)
 
 #### * To get the default value as of today 
+```
 from datetime import date
 join_date = models.DateField('The date joined as member', default=date.today)
+```
 
 #### * Define toString function for each object
 If it is not defined, in backend admin page, it would only showing as "object1/object2 without detail info". Could use str() to convert the non-char fields.
@@ -39,8 +41,9 @@ def __str__(self):
 ```
 
 #### * Regarding timezone setting
+```
 TIME_ZONE = 'Asia/Shanghai'  ---> if not set, default using UTC
 USE_TZ = True
-
+```
 
 
