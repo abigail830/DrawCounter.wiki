@@ -46,4 +46,16 @@ TIME_ZONE = 'Asia/Shanghai'  ---> if not set, default using UTC
 USE_TZ = True
 ```
 
+#### * To access in backend admin page
+First to create user
+``` 
+python manage.py createsuperuser
+```
+Then to add the required table into admin
+```
+from counter.models import Member,Counter
+# Register your models here.
+admin.site.register(Member)
+admin.site.register(Counter)
+```
 
